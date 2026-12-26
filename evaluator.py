@@ -10,10 +10,10 @@ def get_protocol():
 def evaluate_security(protocol):
   data = KNOWLEDGE_BASE[protocol]
   return {
-    "Protocol": protocol,
-    "Status": data["status"],
-    "Outdated": data["outdated"],
-    "Issue": data["issue"],
-    "Recommendation": data["recommendation"]
+    "protocol": protocol,
+    "status": data["status"],
+    "outdated": data["outdated"],
+    "issue": data["issue"],
+    "recommendation": data["recommendation"]
   }
   
