@@ -1,2 +1,2 @@
 # wifi-security-awareness-checker
-Comprehensive Python tool to evaluate Wi-Fi security settings and generate reports.
+A Python-based tool that evaluates Wi-Fi security settings (WPA3, WPA2, WEP, Open), identifies weak/outdated protocols, displays recommendations, and generates a basic security report.
